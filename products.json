@@ -1,0 +1,45 @@
+[
+    
+    {
+        "name" : "Sperta Men's Softshell Pants",
+        "description":"Odolnosť nemusí znamenať kompromis v pohybe alebo pohodlí. Sperta Pants sme preverili v najnáročnejšom teréne, od alpských scramble pasáží až po technické nástupy pod steny, a vždy obstáli.",
+        "price": 99.90,
+        "currency":"€",
+        "imgUrl":"https://zajo.bwcdn.net/media/2025/09/3/2/sperta-men-s-softshell-pants-329829-size-large-v-2.webp",
+        "category" : "Nohavice"
+        
+    },
+    
+    {
+        "name" : "Spiro Men's Insulated Hybrid Jacket",
+        "description":"Spiro Insulated Jacket ti dovolí ísť ďalej v dokonalom pohodlí a teple.",
+        "price": 109.90,
+        "currency":"€",
+        "imgUrl":"https://zajo.bwcdn.net/media/2025/07/3/1/spiro-men-s-insulated-hybrid-jacket-317359-size-large-v-2.webp",
+        "category" : "Bunda"
+        
+        
+    },
+        {
+        "name" : "Tereno Men's Winter Softshell Pants",
+        "description":"Pre horských nadšencov, ktorí sa zimy neboja. Vnútorná mriežkovaná štruktúra vytvára vzduchové vrecká priamo pri pokožke, ktoré ťa udržia v teple počas mrazivých dní aj pri intenzívnych výšľapoch..",
+        "price": 99.99,
+        "currency":"€",
+        "imgUrl":"https://zajo.bwcdn.net/media/2025/09/3/2/tereno-men-s-winter-softshell-pants-328346-size-banner-large-v-2.webp",
+        "category" : "Nohavice"
+        
+    },
+    
+    {
+        "name" : "Alto Men's Winter Down Jacket",
+        "description":"Najteplejšia bunda, akú sme kedy vytvorili. Alto vzniklo ako odpoveď na páperové bundy minulosti",
+        "price": 199.99,
+        "currency":"€",
+        "imgUrl":"https://zajo.bwcdn.net/media/2025/07/3/1/alto-men-s-winter-down-jacket-317383-size-large-v-2.webp",
+        "category" : "Bunda"
+        
+    }
+    
+
+    
+]
